@@ -11,7 +11,7 @@ const Template9 = ({ data }) => {
       <div className="bg-white p-8 max-w-4xl mx-auto">
         <div className="flex justify-between items-start mb-8">
           <div>
-            <h1 className="text-3xl font-bold text-orange-600 mb-2">Invoice</h1>
+            <h1 className="text-3xl font-bold text-orange-600 mb-2">Quotation</h1>
             <h2 className="text-xl font-bold">
               {yourCompany.name || "Your Company Name"}
             </h2>
@@ -20,11 +20,11 @@ const Template9 = ({ data }) => {
           </div>
           <div className="text-right">
             <p>
-              <span className="font-semibold">Invoice#:</span>{" "}
+              <span className="font-semibold">Quotation#:</span>{" "}
               {invoice.number || "N/A"}
             </p>
             <p>
-              <span className="font-semibold">Invoice Date:</span>{" "}
+              <span className="font-semibold">Quotation Date:</span>{" "}
               {invoice.date
                 ? format(new Date(invoice.date), "MMM dd, yyyy")
                 : "N/A"}
