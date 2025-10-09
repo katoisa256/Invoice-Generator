@@ -10,17 +10,18 @@ const Template9 = ({ data }) => {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
 
   useEffect(() => {
-    if (!isAuthenticated) {
+    if (localStorage.getItem('isAuthenticated') !== 'true') {
       // eslint-disable-next-line no-alert
       const input = window.prompt('Enter password to view this template:');
      
       if (input === import.meta.env.VITE_KEY) {
         setIsAuthenticated(true);
+        localStorage.setItem('isAuthenticated', 'true');
       }
     }
   }, [isAuthenticated]);
 
-  if (!isAuthenticated) {
+  if (localStorage.getItem('isAuthenticated') !== 'true') {
     return (
       <div className="flex items-center justify-center h-screen">
         <div className="text-xl font-semibold text-red-600">
